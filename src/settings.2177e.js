@@ -1,0 +1,1 @@
+window._CCSettings={platform:"web-mobile",groupList:["default"],collisionMatrix:[[true]],hasResourcesBundle:true,hasStartSceneBundle:false,remoteBundles:[],subpackages:[],launchScene:"db://assets/scenes/Loading.fire",orientation:"",jsList:[],bundleVers:{internal:"52d36",cgs:"2cd6a",lizi:"1cdeb",musics:"71021",resources:"ddba9",textures:"ef02c",textures2:"445b1",main:"deb87"}};
